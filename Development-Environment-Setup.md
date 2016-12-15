@@ -1,5 +1,3 @@
-# Development Environment Setup
-
 1. Clone this repository and update submodules
 
         git clone git@github.com:MadeFromTheBlue/angle.git
@@ -12,4 +10,4 @@
 ----
 
 **What Next: [Understanding the Angle
-Codebase](https://github.com/MadeFromTheBlue/angle/wiki/Understanding-Codebase)**
+Codebase](https://github.com/MadeFromTheBlue/angle/wiki/Understanding-the-Angle-Codebase)**
