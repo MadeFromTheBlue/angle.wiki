@@ -9,5 +9,7 @@
 3. Select "Gradle"
 4. Click Finish and let IntelliJ do it's thing
 
+----
+
 **What Next: [Understanding the Angle
 Codebase](https://github.com/MadeFromTheBlue/angle/wiki/Understanding-Codebase)**
