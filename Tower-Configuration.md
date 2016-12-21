@@ -1,6 +1,8 @@
 # Creating a New Tower Configuration
 To create a new tower, you need to create a new tower configuration in the
-`angle/server/src/main/resources/configs/towers/` directory.
+`angle/server/src/main/resources/configs/towers/` directory. The tower configurations are JSON
+files. The tower config should be named something logical (i.e. "lightning\_tower.json" not
+"tower2.json").
 
 # Modifying an Existing Tower Configuration
 All existing tower configurations should be in `angle/server/src/main/resources/configs/towers/`.
@@ -13,6 +15,9 @@ All existing tower configurations should be in `angle/server/src/main/resources/
 - (R) `name`: the display name of the tower
 - (R) `provided_by`: the functionality provider for the tower
 - (R) `price`: the price of the tower
+- `upgrades_to`: an array of entity names that the tower can upgrade to. For example,
+  `"towers.air2"` indicates that the tower can be upgraded to a air2 with the config in
+  `configs/towers/air2.json`
 
 ## Directional Tower Specific
 - (R) `dtheta`: the width of the fire angle in radians
@@ -35,5 +40,6 @@ All existing tower configurations should be in `angle/server/src/main/resources/
         "initial_angle": "random",
         "fire_rate": 2,
         "range": 5,
-        "is_area_of_effect": false
+        "is_area_of_effect": false,
+        "upgrades_to": ["towers.air2"]
     }
