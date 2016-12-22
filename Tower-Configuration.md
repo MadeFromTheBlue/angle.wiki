@@ -1,7 +1,7 @@
 # Creating a New Tower Configuration
 To create a new tower, you need to create a new tower configuration in the
 `angle/server/src/main/resources/configs/towers/` directory. The tower configurations are JSON
-files. The tower config should be named something logical (i.e. `lightning\_tower.json` not
+files. The tower config should be named something logical (i.e. `lightning_tower.json` not
 `tower2.json`).
 
 # Modifying an Existing Tower Configuration
