@@ -9,10 +9,16 @@ is responsible for the gameplay and configuration loading. Any code that needs t
 the two should be in Shared. Shared should be as small as possible.
 
 # Client-Server Communication
-The Client and Server communicate via TCP. Angle uses BCF to encode the message.
+The Client and Server communicate via TCP. Angle uses BCF to encode the messages.
 
 # Client
 
 # Server
+## Configuration
+The server contains the master configuration. This configuration will be propagated to the clients
+when necessary. The configuration is done in JSON in `server/src/main/resources/configs`. The
+following are links to wikis about the configuration options for various entities.
+
+- [Tower Configuration](https://github.com/MadeFromTheBlue/angle/wiki/Tower-Configuration)
 
 # Shared
